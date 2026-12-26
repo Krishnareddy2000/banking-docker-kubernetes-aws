@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: banking-app
+  labels:
+    app: banking-app
+spec:
+  type: ClusterIP
+  selector:
+    app: banking-app
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080
